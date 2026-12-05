@@ -1,0 +1,29 @@
+# Ability SMP Season 2 launch settings
+countdown-seconds: 10
+launch-world: world
+random-radius: 2500
+minimum-player-distance: 100
+random-attempts-per-player: 100
+teleport-players-to-lobby-on-start: true
+prevent-damage-during-countdown: true
+launch-only-once: true
+
+messages:
+  prefix: "&8[&bABILITY SMP&8] "
+  starting: "&bThe Ability SMP launch is beginning!"
+  cancelled: "&cThe launch sequence was cancelled."
+  launched: "&aThe world is yours. Good luck!"
+  already-launched: "&cThe SMP has already launched. Ask an admin to reset it."
+  no-world: "&cLaunch world is not set or does not exist."
+  no-center: "&cSet the random spawn center first with /ability setcenter."
+
+titles:
+  countdown-title: "&bABILITY SMP"
+  countdown-subtitle: "&fLaunching in &e%seconds%&f..."
+  launch-title: "&b&lABILITY SMP"
+  launch-subtitle: "&fYour journey begins now."
+
+sounds:
+  countdown: "BLOCK_NOTE_BLOCK_HAT"
+  final-countdown: "BLOCK_NOTE_BLOCK_PLING"
+  launch: "UI_TOAST_CHALLENGE_COMPLETE"

@@ -1,0 +1,15 @@
+name: AbilitySMPStart
+version: 1.0.0
+main: com.abilitysmp.start.AbilitySMPStart
+api-version: '1.21'
+author: Ability SMP
+description: Cinematic randomized SMP launch sequence.
+commands:
+  ability:
+    description: Ability SMP launch controls
+    usage: /ability <setlobby|setcenter|setworld|start|cancel|reset|status>
+    permission: ability.admin
+permissions:
+  ability.admin:
+    description: Allows managing the Ability SMP launch
+    default: op
